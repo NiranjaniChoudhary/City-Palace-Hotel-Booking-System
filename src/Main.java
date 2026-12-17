@@ -86,7 +86,11 @@ public class Main {
                     System.out.print("Enter Check-out Day: ");
                     int outDay = scanner.nextInt();
                     LocalDate checkOut = LocalDate.of(outYear, outMonth, outDay);
-
+                    if (!checkOut.isAfter(checkIn)) {
+                    System.out.println("Invalid dates! Check-out must be after check-in.");
+                       break;
+                    }
+                    
                     Booking booking = new Booking(customerId, customer, selectedRoom, checkIn, checkOut);
 
                     hotel.addBooking(booking);
