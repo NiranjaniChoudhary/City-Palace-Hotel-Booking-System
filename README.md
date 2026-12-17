@@ -17,7 +17,7 @@ Technologies Used
 
 * Java
 * IntelliJ IDEA
-* Object-Oriented Software Architecture (OOSA)
+* Object-Oriented Programming (OOP)
 * Git and GitHub
 
   
