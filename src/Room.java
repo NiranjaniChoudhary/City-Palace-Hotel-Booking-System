@@ -3,13 +3,13 @@ public class Room {
     private int roomNumber;
     private String roomType;
     private double pricePerNight;
-    private boolean available;
+    private String status;
 
     public Room(int roomNumber, String roomType, double pricePerNight) {
         this.roomNumber = roomNumber;
         this.roomType = roomType;
         this.pricePerNight = pricePerNight;
-        this.available = true;
+        this.status = "Available";
     }
 
     public int getRoomNumber() {
@@ -24,22 +24,22 @@ public class Room {
         return pricePerNight;
     }
 
-    public boolean isAvailable() {
-        return available;
+    public String getRoomStatus() {
+        return status;
     }
 
-    public void setAvailable(boolean available) {
-        this.available = available;
+    public void setRoomStatus(String status) {
+        this.status = status;
     }
 
     public void releaseRoom() {
-        available = true;
+        status = "Available";
     }
 
     public void displayRoomDetails() {
         System.out.println("Room Number: " + roomNumber);
         System.out.println("Room Type: " + roomType);
         System.out.println("Price per Night: €" + pricePerNight);
-        System.out.println("Available: " + (available ? "Yes" : "No"));
+        System.out.println("Status: " + status);
     }
 }
