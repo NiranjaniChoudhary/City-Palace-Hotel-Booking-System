@@ -48,7 +48,7 @@ public class Hotel {
     }
 
     public void displayBookings() {
-        System.out.println("\n--- Hotel Bookings ---");
+        System.out.println("--- Hotel Bookings ---");
 
         if (bookings.isEmpty()) {
             System.out.println("No bookings found.");
