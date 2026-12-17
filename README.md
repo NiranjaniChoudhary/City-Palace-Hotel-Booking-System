@@ -40,8 +40,8 @@ How to Carry Out
 
 Limitations
 
-*Data is stored in memory only and is lost when the program is close.
-*Bookings use a number of nights rather than calendar dates.
+* Data is stored in memory only and is lost when the program is close.
+* Bookings use a number of nights rather than calendar dates.
    
 Future Improvements
 
