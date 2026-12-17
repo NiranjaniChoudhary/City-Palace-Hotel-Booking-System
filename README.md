@@ -22,6 +22,7 @@ Technologies Used
 
   
 Project Structure
+
 * Main.java – Main application and menu.
 * Room.java – Information on rooms and their availability.
 * Customer.java – Customer information.
@@ -36,8 +37,14 @@ How to Carry Out
 3. Open the Main.java file.
 4. Run the main() method.
 5. Follow the menu instructions shown in the console.
+
+Limitations
+
+*Data is stored in memory only and is lost when the program is close.
+*Bookings use a number of nights rather than calendar dates.
    
 Future Improvements
+
 * Database link.
 * Graphical user interface.
 * Online room reservations.
